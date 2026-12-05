@@ -1,0 +1,360 @@
+import type { Dictionary } from "@/shared/interfaces";
+
+export const en: Dictionary = {
+  meta: {
+    title: "Kemetrix Commerce — Your store is ready. Just choose.",
+    description:
+      "Pick your business and the features you need, subscribe monthly, and get your store live under your name.",
+  },
+
+  common: {
+    forwardArrow: "→",
+    externalArrow: "↗",
+    currency: "EGP",
+    featuresCount: "{count} features",
+    check: "✓",
+    close: "Close",
+    cancel: "Cancel",
+    confirm: "Confirm",
+    save: "Save",
+    search: "Search",
+    copy: "Copy",
+    copied: "Copied",
+    estimate: "Estimate",
+    themeDark: "Switch to dark mode",
+    themeLight: "Switch to light mode",
+  },
+
+  nav: {
+    logoLabel: "Kemetrix — Home",
+    links: {
+      platform: "Platform",
+      how: "How it works",
+      sectors: "Sectors",
+      delivery: "What you get",
+      support: "Support",
+    },
+    switchLanguage: "ع",
+    switchLanguageLabel: "العربية",
+    login: "Log in",
+  },
+
+  subNav: {
+    product: "Kemetrix Commerce",
+    links: {
+      overview: "Overview",
+      how: "How it works",
+      build: "Build your store",
+      faq: "FAQ",
+    },
+    cta: "Build your store",
+  },
+
+  hero: {
+    previewUrl: "my-store.kemetrix.store",
+    steps: ["1 Pick your business", "2 Pick features", "3 Subscribe & go live"],
+    titleLine1: "Your store is ready.",
+    titleLine2: "Just choose.",
+    lead: "Pick your business and the features you need from what we offer, subscribe with a simple monthly plan, and get your store running under your name.",
+    ctaPrimary: "Build your store now",
+    ctaSecondary: "How it works",
+    badge: "Ready stores for restaurants, fashion, supermarkets and factories",
+    previewCaption: "Your store on mobile and desktop, from day one",
+  },
+
+  how: {
+    eyebrow: "How it works",
+    titleLine1: "3 steps.",
+    titleLine2: "Not a single line of code.",
+    steps: [
+      {
+        title: "Pick your business",
+        body: "Restaurant, fashion, supermarket or factory. Each one gets a ready store with its own tools.",
+      },
+      {
+        title: "Pick features",
+        body: "Take only the features you need, all in one monthly subscription.",
+      },
+      {
+        title: "Subscribe & go live",
+        body: "The moment your subscription is confirmed, your store is handed over, live, with your name and colours.",
+      },
+    ],
+  },
+
+  power: {
+    eyebrow: "More than a store",
+    titleLine1: "A store that thinks with you.",
+    titleLine2: "And your team in plain sight.",
+    forecast: {
+      title: "Next month's earnings forecast",
+      body: "We analyse your sales and tell you how much you can expect to earn next month, and which products will sell more.",
+      badgeLabel: "December forecast",
+      badgeValue: "↑ 12%",
+      chartLabel: "Sales grew every month from June to November; December is forecast up 12%.",
+      months: ["Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    },
+    staff: {
+      title: "Employee tracking",
+      body: "Attendance, permissions per employee, and each person's performance by orders.",
+      rows: [
+        { initial: "S", name: "Sara Mahmoud", meta: "Cashier · 32 orders", status: "Present", present: true },
+        { initial: "K", name: "Karim Adel", meta: "Delivery · 18 orders", status: "Present", present: true },
+        { initial: "H", name: "Heba Samy", meta: "Stock", status: "On leave", present: false },
+      ],
+    },
+    monthly: {
+      title: "Monthly follow-up with you",
+      body: "Every month you get a report of your numbers, and the Kemetrix team reviews it with you and tells you what to focus on next.",
+      reportTitle: "November report",
+      reportBadge: "Ready",
+      findings: [
+        "Sales up 8% on October",
+        "Best day: Thursday, 8–11 pm",
+        "Suggestion: a dessert offer early in the week",
+      ],
+      footer: "Follow-up call · Sunday 7 December",
+    },
+  },
+
+  builder: {
+    eyebrow: "Build your store",
+    titleLine1: "Choose what you need.",
+    titleLine2: "In one affordable monthly plan.",
+    step1: { badge: "1", title: "Business.", hint: "What do you sell?" },
+    includedIn: "Included in the {sector} base package",
+    included: [
+      "Ready store designed for {short}",
+      "Orders and products dashboard",
+      "Cash on delivery",
+      "Arabic and English",
+      "Hosting and security",
+    ],
+    step2: { badge: "2", title: "Features.", hint: "Add what you need." },
+    sectorOnly: "For {sector}",
+    forAll: "For every sector",
+    added: "Added",
+    add: "+ Add",
+    hot: "Most requested",
+    step3: { badge: "3", title: "Look.", hint: "Your store's name and colour." },
+    wizard: {
+      steps: ["Business", "Features", "Look"],
+      progress: "Step {n} of {total}",
+      next: "Next",
+      back: "Back",
+      selectedCount: "{n} selected",
+      preview: "Your store preview",
+      showPreview: "See preview",
+      livePreview: "Live preview",
+    },
+    storeNameLabel: "Store name",
+    colorLabel: "Store colour:",
+    summary: {
+      title: "Your monthly plan",
+      edit: "Edit",
+      basePackage: "{sector} base package",
+      note: "A simple, affordable monthly plan with hosting, support and updates. Change features or cancel any time.",
+      cta: "Subscribe & get your store",
+      caption: "Your store is handed over right after the subscription is confirmed",
+      addProduct: "Add {product}",
+    },
+  },
+
+  delivery: {
+    eyebrow: "With your subscription",
+    titleLine1: "All of this is yours.",
+    titleLine2: "From day one.",
+    tiles: [
+      { title: "A live, published store", body: "Your name, colours and products, ready to take orders." },
+      { title: "A complete dashboard", body: "Orders, products, customers and reports in one place." },
+      { title: "Hosting and security", body: "Fast servers, an SSL certificate and security updates for the whole subscription." },
+      { title: "Training for your team", body: "An online session that walks your team through everything in the dashboard." },
+      { title: "Support and follow-up", body: "A real team answering you on WhatsApp and email." },
+      { title: "Add features later", body: "Any feature you skipped, add it any time on the same subscription." },
+    ],
+  },
+
+  faq: {
+    title: "Frequently asked questions",
+    items: [
+      { q: "Do I own the store?", a: "Yes. The store, the data and the domain are all in your name." },
+      {
+        q: "When do I get the store?",
+        a: "Right away. As soon as your subscription is confirmed, your store is live and you receive your dashboard login.",
+      },
+      {
+        q: "Can I add features after I get it?",
+        a: "Any time. Pick the feature from the dashboard and it's enabled on your subscription immediately.",
+      },
+      {
+        q: "Is the subscription monthly?",
+        a: "Yes, a simple, affordable monthly plan with hosting, support and follow-up. Pay by card, Fawry or InstaPay, and cancel any time.",
+      },
+    ],
+  },
+
+  finalCta: {
+    titleLine1: "Your store is ready.",
+    titleLine2: "Waiting for you to choose.",
+    body: "Your project... is on us. Pick your business and features; the Kemetrix team handles the rest.",
+    primary: "Build your store now",
+    secondary: "Talk to sales",
+  },
+
+  footer: {
+    tagline: "Building the future with Egyptian roots.",
+    platform: { title: "Platform", how: "How it works", build: "Build your store", faq: "FAQ" },
+    sectors: { title: "Sectors", food: "Restaurants", fashion: "Fashion", market: "Supermarkets", factory: "Factories" },
+    company: { title: "Company", about: "About Kemetrix", contact: "Contact us", terms: "Terms & privacy" },
+    copyright: "© 2026 Kemetrix. All rights reserved.",
+  },
+
+  sectors: {
+    food: {
+      glyph: "R",
+      label: "Restaurant & café",
+      short: "restaurants",
+      desc: "Menu, orders and delivery",
+      sampleStore: "Al Beit Restaurant",
+      tagline: "Open now · Delivery",
+      cta: "Order · 2 items",
+      products: [
+        { name: "Chicken shawarma fatta", price: "EGP 145" },
+        { name: "Large koshari", price: "EGP 60" },
+      ],
+    },
+    fashion: {
+      glyph: "F",
+      label: "Fashion & apparel",
+      short: "fashion",
+      desc: "Sizes, colours and stock",
+      sampleStore: "Nour Studio",
+      tagline: "Shipping to every governorate",
+      cta: "Add to cart",
+      products: [
+        { name: "Oversized cotton T-shirt", price: "EGP 350" },
+        { name: "Denim jacket", price: "EGP 950" },
+      ],
+    },
+    market: {
+      glyph: "S",
+      label: "Supermarket",
+      short: "supermarkets",
+      desc: "By weight, by count, delivery slots",
+      sampleStore: "Al Hay Market",
+      tagline: "Open until 12 am",
+      cta: "Checkout",
+      products: [
+        { name: "Local tomatoes · 1 kg", price: "EGP 22" },
+        { name: "Full-cream milk · 1 L", price: "EGP 42" },
+      ],
+    },
+    factory: {
+      glyph: "W",
+      label: "Factory & wholesale",
+      short: "factories",
+      desc: "Volume pricing and quotes",
+      sampleStore: "Nile Packaging Factory",
+      tagline: "Selling to traders and companies",
+      cta: "Request a quote",
+      products: [
+        { name: "PET bottle 500 ml · 200 pcs", price: "EGP 850" },
+        { name: "28 mm cap · 1,000 pcs", price: "EGP 420" },
+      ],
+    },
+  },
+
+  features: {
+    qr: { title: "QR table menu", desc: "Customers scan and order from the table; the order goes to the kitchen." },
+    zones: { title: "Delivery zones & tracking", desc: "Fees per zone and live order tracking." },
+    sizes: { title: "Sizes & colours with separate stock", desc: "Stock per size and colour, so you never sell what's sold out." },
+    guide: { title: "Size guide", desc: "A size chart per product that cuts returns." },
+    weight: { title: "Sell by weight", desc: "By the kilo or by the piece in the same cart." },
+    slots: { title: "Delivery slots", desc: "Customers pick the time that suits them." },
+    tiers: { title: "Volume pricing", desc: "The more they buy, the lower the price, automatically." },
+    quotes: { title: "Quotes & trade accounts", desc: "Traders request a quote and you reply from the dashboard." },
+    forecast: { title: "Next month's earnings forecast", desc: "Sales analysis and a profit forecast for next month." },
+    staff: { title: "Employee tracking", desc: "Attendance, permissions and each employee's performance." },
+    monthly: { title: "Monthly follow-up with our team", desc: "A monthly report and a call to review your numbers." },
+    pay: { title: "Online payments", desc: "Cards, Fawry, InstaPay and mobile wallets." },
+    domain: { title: "Your own domain", desc: "yourstore.com instead of the sub-address." },
+    wa: { title: "WhatsApp notifications", desc: "Order confirmation and tracking sent to the customer on WhatsApp." },
+    coupons: { title: "Coupons & offers", desc: "Time-limited discounts and offers." },
+    reports: { title: "Advanced reports", desc: "Sales, customers and products in detail." },
+    app: { title: "Store mobile app", desc: "An iOS and Android app with your store's name." },
+  },
+
+  accents: {
+    indigo: "Indigo",
+    midnight: "Navy",
+    teal: "Green",
+    amber: "Amber",
+    rose: "Red",
+  },
+
+  subscribe: {
+    back: "Back to your choices",
+    titleLine1: "Confirm your subscription.",
+    titleLine2: "And your store is yours right away.",
+    account: {
+      title: "Your details",
+      fullName: "Full name",
+      phone: "Mobile number",
+      phonePrefix: "+20",
+      email: "Email",
+      password: "Password",
+      showPassword: "Show password",
+      hidePassword: "Hide password",
+      haveAccount: "Have an account? Log in",
+    },
+    store: {
+      title: "Your store link",
+      label: "Store link",
+      suffix: ".kemetrix.store",
+      available: "✓ Available",
+      taken: "That name is taken, try another",
+      checking: "Checking...",
+    },
+    payment: {
+      title: "Payment method",
+      card: "Bank card",
+      fawry: "Fawry",
+      instapay: "InstaPay",
+      cardFieldsNote: "Card details are entered on the payment provider's secure page.",
+    },
+    terms: "I agree to the {terms}",
+    termsLink: "terms & privacy policy",
+    submit: "Confirm subscription",
+    submitting: "Confirming your subscription...",
+    paymentFailed: "Payment didn't go through. Try again or choose another method.",
+    errors: {
+      required: "This field is required",
+      email: "Enter a valid email",
+      phone: "Enter a valid mobile number",
+      password: "Password must be at least 8 characters",
+    },
+  },
+
+  success: {
+    titleLine1: "Your store is live.",
+    titleLine2: "Congratulations, {name}.",
+    body: "We've sent your login details to your email and mobile. You can start adding products now.",
+    openStore: "Open store",
+    demoName: "Ahmed",
+    video: "Watch the getting-started video",
+    checklistTitle: "Your first 3 things to do",
+    checklist: ["Add your first product", "Add your employees", "Share your store link"],
+  },
+
+  login: {
+    panelLine: "Your project... is on us.",
+    title: "Welcome back.",
+    identifier: "Mobile or email",
+    password: "Password",
+    forgot: "Forgot password?",
+    submit: "Log in",
+    otp: "Log in with a code by SMS",
+    noStore: "No store yet? Build yours",
+    error: "Those details aren't right, try again",
+  },
+};

@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  --color-midnight: #161618;
+  --color-indigo: #5856d6;
+  --color-mint: #2dd4bf;
+  --color-amber: #f5b544;
+
+  --color-night: #2a2a2d;
+  --color-slate: #6e6e73;
+  --color-haze: #86868b;
+  --color-mist: #d2d2d7;
+  --color-cloud: #f5f5f7;
+  --color-white: #ffffff;
+  --color-hairline: rgb(0 0 0 / 0.1);
+  --color-indigo-50: #efeffd;
+  --color-indigo-100: #e3e2fb;
+  --color-indigo-300: #a9a8f2;
+  --color-indigo-block: #6b69e0;
+  --color-mint-700: #0f766e;
+  --color-mint-50: #e3f8f5;
+  --color-amber-50: #fdf1da;
+  --color-amber-text: #8a5a00;
+  --color-line-dark: #3a3a3c;
+  --color-nav-link-dark: #d1d1d6;
+  --color-row-divider: #ececef;
+  --color-chip: #f0f0f3;
+  --color-chrome: #ececee;
+  --color-feature-on: #f6f6ff;
+  --color-checkbox-off: #d1d1d6;
+  --color-danger: #d70015;
+  --color-danger-50: #ffe5e7;
+
+  --color-canvas: #f5f5f7;
+  --color-surface: #ffffff;
+  --color-ink: #1d1d1f;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Arabic", var(--font-readex), "Segoe UI", sans-serif;
+  --font-latin: -apple-system, BlinkMacSystemFont, "SF Pro Display", var(--font-sora), "Segoe UI", sans-serif;
+
+  --radius-pill: 999px;
+  --radius-big: 24px;
+  --radius-card: 20px;
+  --radius-window: 12px;
+  --radius-option: 16px;
+  --radius-row: 14px;
+  --radius-input: 10px;
+  --radius-small: 10px;
+  --radius-badge: 6px;
+
+  --shadow-ring: 0 0 0 1px var(--color-hairline), 0 1px 2px rgb(0 0 0 / 0.04);
+  --shadow-ring-selected: 0 0 0 2px var(--color-indigo), 0 10px 28px -14px rgb(88 86 214 / 0.6);
+  --shadow-window: 0 0 0 1px rgb(0 0 0 / 0.12), 0 24px 70px -12px rgb(0 0 0 / 0.45), 0 8px 22px -8px rgb(0 0 0 / 0.25);
+  --shadow-summary: 0 0 0 1px rgb(255 255 255 / 0.06), 0 32px 64px -32px rgb(0 0 0 / 0.55);
+  --shadow-chip: 0 0 0 0.5px rgb(0 0 0 / 0.06), 0 1px 3px rgb(0 0 0 / 0.1);
+  --shadow-float: 0 0 0 1px var(--color-hairline), 0 12px 32px -12px rgb(0 0 0 / 0.25);
+  --shadow-focus: 0 0 0 4px rgb(88 86 214 / 0.28);
+
+  --breakpoint-desk: 900px;
+
+  --ease-brand: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --animate-up: up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes up {
+    from {
+      opacity: 0;
+      transform: translateY(24px) scale(0.99);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+:root {
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-midnight: #141416;
+  --color-indigo: #5e5ce6;
+  --color-canvas: #0a0a0b;
+  --color-surface: #1c1c1e;
+  --color-ink: #f5f5f7;
+  --color-slate: #a1a1a6;
+  --color-haze: #8e8e93;
+  --color-mist: #38383a;
+  --color-hairline: rgb(255 255 255 / 0.1);
+  --color-chip: #2c2c2e;
+  --color-chrome: #2a2a2c;
+  --color-row-divider: #2c2c2e;
+  --color-feature-on: #24243a;
+  --color-indigo-50: #24244a;
+  --color-indigo-100: #2f2e5e;
+  --color-mint-50: #0f2b2a;
+  --color-amber-50: #2f2410;
+  --color-danger-50: #3a1418;
+  --color-line-dark: #3a3a3c;
+  --color-checkbox-off: #48484a;
+}
+
+[data-theme="dark"] .text-indigo {
+  color: var(--color-indigo-300);
+}
+[data-theme="dark"] .text-mint-700 {
+  color: var(--color-mint);
+}
+[data-theme="dark"] .text-amber-text {
+  color: var(--color-amber);
+}
+[data-theme="dark"] .text-danger {
+  color: #ff6961;
+}
+[data-theme="dark"] .bg-midnight {
+  outline: 1px solid var(--color-hairline);
+  outline-offset: -1px;
+}
+[data-theme="dark"] :focus-visible {
+  outline-color: var(--color-mint);
+}
+
+.theme-light {
+  --color-canvas: #f5f5f7;
+  --color-surface: #ffffff;
+  --color-ink: #1d1d1f;
+  --color-slate: #6e6e73;
+  --color-mist: #d2d2d7;
+  --color-hairline: rgb(0 0 0 / 0.1);
+  --color-row-divider: #ececef;
+  color: var(--color-ink);
+}
+
+@utility glass {
+  background-color: color-mix(in srgb, var(--color-surface) 72%, transparent);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  backdrop-filter: saturate(180%) blur(24px);
+}
+
+@utility glass-dark {
+  background-color: rgb(22 22 24 / 0.72);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  backdrop-filter: saturate(180%) blur(24px);
+}
+
+@utility wallpaper {
+  background-color: #1b1a4a;
+  background-image:
+    radial-gradient(60% 80% at 12% 18%, rgb(88 86 214 / 0.95), transparent 62%),
+    radial-gradient(50% 70% at 88% 26%, rgb(45 212 191 / 0.7), transparent 60%),
+    radial-gradient(70% 90% at 62% 105%, rgb(245 181 68 / 0.65), transparent 60%),
+    radial-gradient(45% 60% at 30% 90%, rgb(236 72 153 / 0.45), transparent 60%),
+    linear-gradient(135deg, #1b1a4a, #2b1f5c 50%, #0f3a44);
+}
+
+@utility text-gradient {
+  background-image: linear-gradient(90deg, var(--color-indigo), #a855f7 55%, var(--color-mint));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+}
+
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  transition: background-color 0.2s;
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html[lang="en"] :is(h1, h2, h3) {
+  letter-spacing: -0.022em;
+}
+
+.latin-display {
+  font-family: var(--font-latin);
+  letter-spacing: -0.03em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-indigo);
+  outline-offset: 2px;
+}
+.on-dark :focus-visible {
+  outline-color: var(--color-mint);
+}
+
+::selection {
+  background: rgb(88 86 214 / 0.25);
+}
+
+.delay-1 {
+  animation-delay: 80ms;
+}
+.delay-2 {
+  animation-delay: 160ms;
+}
+.delay-3 {
+  animation-delay: 300ms;
+}
+
+summary {
+  list-style: none;
+  cursor: pointer;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.lift {
+  transition:
+    box-shadow 0.2s,
+    background-color 0.2s,
+    transform 0.2s;
+}
+.lift:hover {
+  transform: translateY(-1px);
+}
+.lift:active {
+  transform: scale(0.99);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-up {
+    animation: none !important;
+  }
+  .lift:hover,
+  .lift:active {
+    transform: none;
+  }
+}
