@@ -13,15 +13,15 @@ export function LoginForm() {
   const error = status === "error" ? l.error : undefined;
 
   return (
-    <div className="flex min-h-dvh flex-col bg-canvas px-6 py-8 desk:px-16">
+    <div className="flex min-h-dvh flex-col bg-canvas px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-6 sm:py-8 desk:px-10 lg:px-16">
       <div className="flex items-center justify-between">
         <Logo label={t.nav.logoLabel} size={26} />
         <ThemeToggle />
       </div>
-      <div className="mx-auto flex w-full max-w-[420px] flex-1 flex-col justify-center py-12">
-        <div className="rounded-big bg-surface p-7 shadow-float sm:p-9">
-          <h1 className="m-0 text-[30px] font-semibold desk:text-[34px]">{l.title}</h1>
-          <form onSubmit={submit} noValidate className="mt-8 flex flex-col gap-5">
+      <div className="mx-auto flex w-full max-w-[420px] flex-1 flex-col justify-center py-8 sm:py-12">
+        <div className="rounded-big bg-surface p-5 shadow-float min-[380px]:p-7 sm:p-9">
+          <h1 className="m-0 text-[26px] leading-tight font-semibold min-[380px]:text-[30px] desk:text-[34px]">{l.title}</h1>
+          <form onSubmit={submit} noValidate className="mt-6 flex flex-col gap-4 sm:mt-8 sm:gap-5">
             <TextField
               label={l.identifier}
               ltr
@@ -53,7 +53,7 @@ export function LoginForm() {
           </form>
         </div>
       </div>
-      <p className="m-0 text-center text-sm text-slate">
+      <p className="m-0 text-center text-sm text-balance text-slate">
         <Link href={ROUTES.build} className="text-indigo hover:underline">
           {l.noStore} {t.common.forwardArrow}
         </Link>
