@@ -16,11 +16,11 @@ export function ProductSubNav() {
 
   return (
     <div className="glass sticky top-0 z-20 border-b border-hairline text-ink">
-      <div className="mx-auto flex h-[52px] max-w-[1040px] items-center justify-between gap-5 px-[22px]">
-        <span dir="ltr" className="font-latin text-xl font-semibold tracking-[-0.02em]">
+      <div className="mx-auto flex h-[52px] max-w-[1040px] items-center justify-between gap-3 px-4 sm:gap-5 sm:px-[22px]">
+        <span dir="ltr" className="min-w-0 truncate font-latin text-lg font-semibold tracking-[-0.02em] sm:text-xl">
           {t.subNav.product}
         </span>
-        <div className="flex items-center gap-6 text-xs">
+        <div className="flex shrink-0 items-center gap-6 text-xs">
           <span className="hidden gap-6 desk:flex">
             {links.map((l) => (
               <Link
@@ -33,7 +33,7 @@ export function ProductSubNav() {
               </Link>
             ))}
           </span>
-          <ButtonLink href={ROUTES.build} variant="pill" className="min-h-0">
+          <ButtonLink href={ROUTES.build} variant="pill" className="min-h-0 whitespace-nowrap">
             {t.subNav.cta}
           </ButtonLink>
         </div>

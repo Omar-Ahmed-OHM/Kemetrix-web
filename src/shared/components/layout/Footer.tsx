@@ -13,13 +13,13 @@ export function Footer() {
   const f = t.footer;
 
   return (
-    <footer className="border-t border-hairline bg-canvas px-6 pt-12 pb-8 text-xs text-slate">
+    <footer className="border-t border-hairline bg-canvas px-4 pt-12 pb-8 text-xs sm:px-6 text-slate">
       <div className="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-10">
         <div className="flex max-w-[300px] flex-col gap-3.5">
           <Logo label={t.nav.logoLabel} size={22} className="self-start" />
           <p className="m-0 leading-[1.7]">{f.tagline}</p>
         </div>
-        <div className="flex flex-wrap gap-[72px]">
+        <div className="grid w-full grid-cols-2 gap-x-8 gap-y-10 min-[420px]:grid-cols-3 sm:flex sm:w-auto sm:flex-wrap sm:gap-[72px]">
           <nav aria-label={f.platform.title} className="flex flex-col gap-3">
             <span className="font-semibold text-ink">{f.platform.title}</span>
             <Link href={ROUTES.how} className={LINK}>{f.platform.how}</Link>

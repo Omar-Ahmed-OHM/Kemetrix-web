@@ -15,11 +15,11 @@ export function ForecastChart({ months, values, label, tone = "dark", height = 2
   };
 
   return (
-    <div role="img" aria-label={label} className="flex items-end gap-3.5" style={{ height }}>
+    <div role="img" aria-label={label} className="flex items-end gap-1.5 sm:gap-3.5" style={{ height }}>
       {values.map((v, i) => {
         const isForecast = i === last;
         return (
-          <div key={months[i]} className="flex h-full flex-1 flex-col items-center justify-end gap-2.5">
+          <div key={months[i]} className="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-2.5">
             <span
               className={cn("w-full rounded-[8px] transition-[height] duration-700 ease-brand", isForecast && "border-2 border-dashed border-mint")}
               style={{
@@ -27,7 +27,7 @@ export function ForecastChart({ months, values, label, tone = "dark", height = 2
                 background: isForecast ? "rgb(45 212 191 / 0.14)" : fills[Math.min(i, fills.length - 1)],
               }}
             />
-            <span className={cn("text-xs", labelClass(i))}>{months[i]}</span>
+            <span className={cn("text-[10px] whitespace-nowrap sm:text-xs", (last - i) % 2 !== 0 && "max-sm:invisible", labelClass(i))}>{months[i]}</span>
           </div>
         );
       })}

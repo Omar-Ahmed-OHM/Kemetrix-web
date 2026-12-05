@@ -14,7 +14,7 @@ export function HeroStoreWindow({ selection }: HeroStoreWindowProps) {
     <div className="text-start" inert>
       <BrowserFrame url={t.hero.previewUrl}>
         <div className="theme-light bg-canvas text-ink">
-          <div className="flex items-center justify-between gap-4 px-5 py-4 sm:px-8 sm:py-5" style={{ background: accent.soft }}>
+          <div className="flex items-center justify-between gap-4 px-3 py-4 sm:px-8 sm:py-5" style={{ background: accent.soft }}>
             <div className="flex min-w-0 items-center gap-3">
               <span
                 aria-hidden="true"
@@ -33,9 +33,9 @@ export function HeroStoreWindow({ selection }: HeroStoreWindowProps) {
             </span>
           </div>
 
-          <div className="grid grid-cols-2 gap-4 px-5 pt-6 sm:px-8">
+          <div className="grid grid-cols-2 gap-2.5 px-3 pt-5 sm:gap-4 sm:px-8 sm:pt-6">
             {sectorCopy.products.map((p, i) => (
-              <div key={p.name} className="flex flex-col gap-2.5 rounded-[14px] bg-surface p-3 shadow-ring">
+              <div key={p.name} className="flex min-w-0 flex-col gap-2.5 rounded-[14px] bg-surface p-2.5 shadow-ring sm:p-3">
                 <span className="aspect-[16/9] rounded-[10px]" style={{ background: productTiles[i] }} />
                 <span className="flex items-center justify-between gap-2">
                   <span className="min-w-0">
@@ -43,7 +43,7 @@ export function HeroStoreWindow({ selection }: HeroStoreWindowProps) {
                     <span className="block text-xs text-slate">{p.price}</span>
                   </span>
                   <span
-                    className="flex size-8 shrink-0 items-center justify-center rounded-full text-lg"
+                    className="flex size-7 shrink-0 items-center justify-center rounded-full text-base sm:size-8 sm:text-lg"
                     style={{ background: accent.soft, color: accent.main }}
                   >
                     +
@@ -53,7 +53,7 @@ export function HeroStoreWindow({ selection }: HeroStoreWindowProps) {
             ))}
           </div>
 
-          <ul className="m-0 flex list-none flex-wrap gap-2 px-5 pt-5 pb-8 sm:px-8 sm:pb-10">
+          <ul className="m-0 flex list-none flex-wrap gap-2 px-3 pt-5 pb-8 sm:px-8 sm:pb-10">
             {featureTitles.map((title) => (
               <li key={title} className="rounded-pill bg-surface px-3 py-1.5 text-xs text-slate shadow-ring">
                 <span className="text-mint-700">{t.common.check}</span> {title}
