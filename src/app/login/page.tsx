@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
+import { ar } from "@/locales/ar";
 import { BrandPanel } from "./ui/BrandPanel";
 import { LoginForm } from "./ui/LoginForm";
+
+export const metadata: Metadata = {
+  title: ar.meta.login,
+  robots: { index: false, follow: true },
+};
 
 export default function LoginPage() {
   return (

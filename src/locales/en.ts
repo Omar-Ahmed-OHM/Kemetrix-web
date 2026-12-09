@@ -5,6 +5,9 @@ export const en: Dictionary = {
     title: "Kemetrix Commerce — Your store is ready. Just choose.",
     description:
       "Pick your business and the features you need, subscribe monthly, and get your store live under your name.",
+    subscribe: "Subscribe and get your store",
+    login: "Log in",
+    success: "Subscription confirmed",
   },
 
   common: {
