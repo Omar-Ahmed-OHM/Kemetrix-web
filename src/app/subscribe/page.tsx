@@ -6,6 +6,7 @@ import { SubscribeView } from "./ui/SubscribeView";
 export const metadata: Metadata = {
   title: ar.meta.subscribe,
   alternates: { canonical: "/subscribe/" },
+  openGraph: { url: "/subscribe/" },
 };
 
 export default function SubscribePage() {

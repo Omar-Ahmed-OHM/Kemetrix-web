@@ -27,11 +27,9 @@ export const metadata: Metadata = {
   title: { default: ar.meta.title, template: `%s | ${SITE_NAME}` },
   description: ar.meta.description,
   applicationName: SITE_NAME,
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "ar_EG",
-    url: "/",
     siteName: SITE_NAME,
     title: ar.meta.title,
     description: ar.meta.description,
